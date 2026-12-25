@@ -35,7 +35,7 @@ function Hero() {
           custom={0}
           className="text-[clamp(10px,1.4vw,14px)] font-light leading-[1] mb-2 uppercase tracking-[3.12px] text-[var(--color-muted)]"
         >
-          Front-End Developer for Businesses &amp; Agencies
+          Front-End Developer
         </motion.span>
 
         <motion.h1
@@ -48,7 +48,7 @@ function Hero() {
           Najaf Ali.
           <br />
 
-          <span className="block text-[clamp(28px,3.8vw,48px)] leading-[1.15] font-regular text-[#8B90A0]">
+          <span className="block tracking-normal text-[clamp(28px,3.8vw,48px)] leading-[1.15] font-regular text-[#8B90A0]">
             Websites that look sharp and work beautifully on every device.
           </span>
         </motion.h1>
@@ -78,7 +78,7 @@ function Hero() {
 
           <Button variant="outline" withArrow className='px-[22px] py-[10px]'
            onClick={() => transitionTo('/contact')}>
-            Let&apos;s build your next website
+            Let&apos;s talk
           </Button>
         </motion.div>
       </div>
