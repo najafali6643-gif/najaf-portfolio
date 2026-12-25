@@ -21,6 +21,22 @@ html {
   scroll-behavior: smooth;
 }
 
+section[id] {
+  scroll-margin-top: 110px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+@media (hover: none) {
+  * {
+    cursor: auto !important;
+  }
+}
+
 html.lenis,
 html.lenis body {
   height: auto;

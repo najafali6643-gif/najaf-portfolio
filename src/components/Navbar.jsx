@@ -7,7 +7,8 @@ const EMAIL = 'najafali6643@gmail.com'
 
 const NAV_LINKS = [
   { label: 'About', href: '#about' },
-  { label: 'Skill', href: '#skills' },
+  { label: 'Skills', href: '#skills' },
+  { label: 'Services', href: '#services' },
   { label: 'Work', href: '#work' },
 ]
 
@@ -246,7 +247,7 @@ function Navbar() {
               withArrow
               onClick={handleContactClick}
             >
-              Get In touch
+              Get in touch
             </Button>
           </div>
 
@@ -476,7 +477,7 @@ function Navbar() {
               withArrow
               onClick={handleContactClick}
             >
-              Get In touch
+              Get in touch
             </Button>
            </div>
            

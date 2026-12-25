@@ -2,7 +2,7 @@ export const skills = [
   {
     number: '01',
     title: 'Front-end Development',
-    items: ['HTML', 'CSS', 'JavaScript', 'React'],
+    items: ['HTML', 'CSS', 'JavaScript', 'React', 'Astro', 'Tailwind CSS'],
   },
   {
     number: '02',

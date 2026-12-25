@@ -2,7 +2,7 @@ import Reveal from './ui/Reveal.jsx'
 
 const socials = [
   {
-    label: 'Linkedin',
+    label: 'LinkedIn',
     href: 'https://www.linkedin.com/in/najafali-dev',
     icon: (
       <svg width="15" height="15" viewBox="0 0 15 15" fill="none" xmlns="http://www.w3.org/2000/svg">
@@ -12,7 +12,7 @@ const socials = [
     ),
   },
   {
-    label: 'Whatsapp',
+    label: 'WhatsApp',
     href: 'https://wa.me/923052564255?text=Hi%20Najaf%2C%20I%20found%20your%20portfolio.',
     icon: (
       <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
@@ -21,7 +21,7 @@ const socials = [
     ),
   },
   {
-    label: 'Github',
+    label: 'GitHub',
     href: 'https://github.com/najafali6643-gif',
     icon: (
       <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">

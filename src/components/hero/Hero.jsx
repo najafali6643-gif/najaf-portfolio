@@ -72,15 +72,26 @@ function Hero() {
           custom={3}
           className="flex items-center mt-3 gap-3 md:mt-3"
         >
-          <Button href="#services" withArrow rotateArrow className='px-[22px] py-[10px] !bg-[var(--color-primary)] !text-[var(--color-page)] hover:!bg-[var(--color-primary)] hover:!text-[var(--color-page)] hover:!shadow-none !transition-transform [&>svg]:!translate-x-0 [&>svg]:!transition-none'>
-            View services
-          </Button>
-
-          <Button variant="outline" withArrow className='px-[22px] py-[10px]'
+          <Button withArrow className='px-[22px] py-[10px] !bg-[var(--color-primary)] !text-[var(--color-page)] hover:!bg-[var(--color-primary)] hover:!text-[var(--color-page)] hover:!shadow-none !transition-transform [&>svg]:!translate-x-0 [&>svg]:!transition-none'
            onClick={() => transitionTo('/contact')}>
             Let&apos;s talk
           </Button>
+
+          <Button href="#services" variant="outline" withArrow rotateArrow className='px-[22px] py-[10px]'>
+            View services
+          </Button>
         </motion.div>
+
+        <motion.p
+          variants={mountVariants}
+          initial="hidden"
+          animate={loaderDone ? 'visible' : 'hidden'}
+          custom={4}
+          className="mt-1 flex items-center gap-2 text-sm text-[var(--color-faint)] opacity-65"
+        >
+          <span className="inline-block h-2 w-2 rounded-full bg-emerald-400" aria-hidden="true" />
+          Available for freelance projects · Karachi, Pakistan · Working remotely
+        </motion.p>
       </div>
 
       {/* PORTRAIT */}

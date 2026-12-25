@@ -39,7 +39,7 @@ function Skills() {
     >
       <Reveal className="flex flex-col items-center gap-4 text-center">
         <h2 className="font-heading text-[clamp(32px,6.5vw,48px)] leading-[1.3] text-[var(--color-primary)] font-light">
-          Technologies I work With
+          Technologies I work with
         </h2>
         <p className="max-w-[520px] text-base text-[var(--color-faint)] opacity-65 md:mt-2">
           A selection of technologies and tools I use to design, build, and develop

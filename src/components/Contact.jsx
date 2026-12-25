@@ -12,7 +12,8 @@ function Contact() {
         <Reveal delay={0.1}>
           <p className="mt-6 max-w-[633px] font-sans text-base leading-6 text-[var(--color-faint)] opacity-65">
             Have a website project in mind? Tell me what you are building,
-            and I will reply with next steps.
+            your timeline, and what success looks like. I will reply with
+            questions, next steps, and whether I am the right fit.
           </p>
         </Reveal>
         <Reveal delay={0.2}>

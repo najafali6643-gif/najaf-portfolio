@@ -12,7 +12,7 @@ function About() {
       id="about"
       className="flex flex-col items-center justify-center gap-10 py-16 px-5 md:flex-row md:px-13 md:py-20 md:item-center md:gap-16"
     >
-      <Parallax className="h-[100%] w-[100%] shrink-0 md:h-[560px] md:w-[560px]">
+      <Parallax className="h-[100%] w-[100%] shrink-0 md:h-[480px] md:w-[480px]">
         <img
           src={aboutPortrait}
           alt="Najaf Ali — portrait"

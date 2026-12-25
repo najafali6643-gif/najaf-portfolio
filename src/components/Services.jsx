@@ -51,7 +51,7 @@ function Services() {
         </span>
         <Button withArrow
         onClick={() => transitionTo('/contact')}>
-          Get In touch
+          Get in touch
         </Button>
        </Reveal>
       </div>
