@@ -11,8 +11,8 @@ function Contact() {
       <div className="max-w-[971px]">
         <Reveal delay={0.1}>
           <p className="mt-6 max-w-[633px] font-sans text-base leading-6 text-[var(--color-faint)] opacity-65">
-            Have a project in mind or looking for someone to bring your website idea
-            to life? Let&apos;s talk about your goals, requirements, and how I can help.
+            Have a website project in mind? Tell me what you are building,
+            and I will reply with next steps.
           </p>
         </Reveal>
         <Reveal delay={0.2}>

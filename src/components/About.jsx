@@ -34,17 +34,17 @@ function About() {
 
         <Reveal delay={0.2}>
           <p className="mt-2 lg:max-w-[500px] text-base leading-[1.5] text-[var(--color-faint)] opacity-65 md:mt-6">
-            I&apos;m an aspiring Front-End Developer focused on building clean,
-            responsive, and modern web experiences. I enjoy turning UI/UX designs
-            into pixel-perfect interfaces and bringing them to life with HTML, CSS,
-            JavaScript, and React.
+            I build clean, responsive websites for businesses and agencies,
+            turning Figma and UI/UX designs into fast, mobile-first interfaces
+            with clear structure, reusable components, and smooth interactions.
           </p>
         </Reveal>
         <Reveal delay={0.3}>
           <p className="mt-1 max-w-[500px] text-base leading-[1.5] text-[var(--color-faint)] opacity-65 md:mt-4">
-            I&apos;ve also worked with WordPress, Webflow, and modern website-building
-            tools, while continuously improving my development and design skills
-            through hands-on projects.
+            I work with React, JavaScript, HTML/CSS, WordPress with Bricks
+            Builder and Elementor, Webflow with CMS collections, Astro, and
+            Tailwind CSS, with careful attention to spacing, typography, and
+            detail on every device.
           </p>
         </Reveal>
 

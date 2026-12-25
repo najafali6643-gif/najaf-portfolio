@@ -33,8 +33,8 @@ function Services() {
           What I Can Do
         </h2>
         <p className="max-w-[600px] text-base text-[var(--color-faint)] opacity-65 md:mt-2">
-          From responsive interfaces to custom websites, I build modern web
-          experiences focused on clean design, usability, and performance.
+          Clean, responsive websites for businesses and agencies, built with
+          clear structure, usability, and performance in mind.
         </p>
       </Reveal>
 
@@ -47,7 +47,7 @@ function Services() {
 
        <Reveal delay={0.15} className="flex flex-col items-start gap-6 justify-between border-t border-[var(--color-border)] border-b border-[var(--color-border)] px-0 py-12 md:flex-row md:items-center md:justify-between md:gap-10 md:px-8 md:py-14">
         <span className="font-heading text-[clamp(24px,2.4vw,32px)] leading-[30px] bg-[linear-gradient(90deg,#EBE1B0_-86.53%,#AEA8FE_100%)] bg-clip-text text-transparent font-light">
-          Have a project in mind? Let&apos;s talk.
+          Let&apos;s build your next website.
         </span>
         <Button withArrow
         onClick={() => transitionTo('/contact')}>

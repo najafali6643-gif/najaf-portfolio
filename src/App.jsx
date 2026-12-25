@@ -22,7 +22,7 @@ function Home() {
   usePageMeta({
     title: 'Najaf Ali — Front-end Developer',
     description:
-      'Front-end Developer for AI & products. Building clean, responsive, and modern web experiences.',
+      'Front-End Developer for businesses and agencies. Clean, responsive websites that look sharp and work beautifully on every device.',
     canonical: 'https://najaf-portfolio.vercel.app/',
   })
 

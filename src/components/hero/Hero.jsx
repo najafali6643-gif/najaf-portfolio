@@ -35,7 +35,7 @@ function Hero() {
           custom={0}
           className="text-[clamp(10px,1.4vw,14px)] font-light leading-[1] mb-2 uppercase tracking-[3.12px] text-[var(--color-muted)]"
         >
-          Front-end Developer
+          Front-End Developer for Businesses &amp; Agencies
         </motion.span>
 
         <motion.h1
@@ -48,8 +48,8 @@ function Hero() {
           Najaf Ali.
           <br />
 
-          <span className="block whitespace-nowrap text-[clamp(32px,4.4vw,56px)] font-regular text-[#8B90A0]">
-            Developer for AI &amp; products.
+          <span className="block text-[clamp(28px,3.8vw,48px)] leading-[1.15] font-regular text-[#8B90A0]">
+            Websites that look sharp and work beautifully on every device.
           </span>
         </motion.h1>
 
@@ -60,10 +60,9 @@ function Hero() {
           custom={2}
           className="max-w-[580px] mt-2 text-base text-[var(--color-faint)] opacity-65 md:max-w-[480px] md:mt-2"
         >
-          Front-end Developer focused on building fast, clean, and
-          modern web experiences. I turn UI/UX designs into pixel-perfect
-          interfaces with HTML, CSS, JavaScript, and React. Based in
-          Karachi, Pakistan.
+          I help businesses and agencies launch clean, responsive websites
+          with React, JavaScript, WordPress, and Webflow. Based in Karachi,
+          Pakistan, working with clients remotely.
         </motion.p>
 
         <motion.div
@@ -73,13 +72,13 @@ function Hero() {
           custom={3}
           className="flex items-center mt-3 gap-3 md:mt-3"
         >
-          <Button href="#work" withArrow rotateArrow className='px-[22px] py-[10px] !bg-[var(--color-primary)] !text-[var(--color-page)] hover:!bg-[var(--color-primary)] hover:!text-[var(--color-page)] hover:!shadow-none !transition-transform [&>svg]:!translate-x-0 [&>svg]:!transition-none'>
-            View my work
+          <Button href="#services" withArrow rotateArrow className='px-[22px] py-[10px] !bg-[var(--color-primary)] !text-[var(--color-page)] hover:!bg-[var(--color-primary)] hover:!text-[var(--color-page)] hover:!shadow-none !transition-transform [&>svg]:!translate-x-0 [&>svg]:!transition-none'>
+            View services
           </Button>
 
           <Button variant="outline" withArrow className='px-[22px] py-[10px]'
            onClick={() => transitionTo('/contact')}>
-            Let&apos;s talk
+            Let&apos;s build your next website
           </Button>
         </motion.div>
       </div>
